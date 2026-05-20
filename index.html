@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quantum Grow — Infraestructura de crecimiento con IA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Inter+Tight:wght@400;500&family=JetBrains+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="qg-styles.css">
+</head>
+<body>
+
+<!-- ════════════ §1 NAVBAR ════════════ -->
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <a href="#" class="navbar-logo">Quantum<span>·</span>Grow</a>
+    <div class="navbar-links">
+      <a href="#testimonios">Trabajo</a>
+      <a href="#arquitectura">Sistema</a>
+      <a href="#trust">Sectores</a>
+      <a href="#">Notas</a>
+    </div>
+    <a href="#pricing" class="navbar-cta">Reservar diagnóstico</a>
+  </div>
+</nav>
+
+<!-- ════════════ §2 HERO ════════════ -->
+<section class="hero" id="hero">
+  <!-- Video (native loop, plays autonomously) -->
+  <div class="hero-video-wrap">
+    <video id="hero-video" class="hero-video" src="assets/hero-loop.mp4" muted loop autoplay playsinline preload="auto" poster="assets/hero-image-1.png"></video>
+    <img id="hero-poster" class="hero-poster" src="assets/hero-image-1.png" alt="Quantum Grow visual">
+  </div>
+  <!-- Gradient overlays -->
+  <div class="hero-gradient"></div>
+  <div class="hero-gradient-b"></div>
+  <!-- Content -->
+  <div class="container">
+    <div class="hero-content" data-reveal-root>
+      <p class="eyebrow reveal">QG / 01 — Infraestructura de crecimiento</p>
+      <h1 class="reveal">Captación, atención y entrega.<br>Sin un humano en el medio.</h1>
+      <p class="hero-subtitle reveal">Diseñamos agentes de IA para clínicas, e-commerce e infoproductos que cierran leads, atienden por WhatsApp y entregan el servicio mientras tú duermes.</p>
+      <div class="hero-ctas reveal">
+        <a href="#arquitectura" class="cta-primary">Ver cómo funciona →</a>
+        <a href="#testimonios" class="cta-secondary">Casos reales</a>
+      </div>
+      <p class="hero-micro reveal">Reuniones de diagnóstico esta semana · Solo 4 plazas por mes</p>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════ §3 PROBLEMA ════════════ -->
+<section class="section problema" id="problema">
+  <div class="container" data-reveal-root>
+    <div>
+      <p class="eyebrow reveal">El problema</p>
+      <h2 class="reveal">Tu negocio crece.<br>Tu calendario también.</h2>
+    </div>
+    <div class="problema-copy">
+      <p class="reveal">Cada lead nuevo es una notificación. Cada cliente, una conversación. Cada servicio, un proceso manual que repites por enésima vez. Y mientras tanto, vender más significa contratar más — o dormir menos.</p>
+      <p class="reveal">El cuello de botella ya no es la demanda. Es tu capacidad de atenderla sin que se rompa la calidad.</p>
+      <p class="reveal">Contratar un equipo te toma seis meses y te baja el margen. Otro CRM no resuelve nada — solo guarda lo que ya estás haciendo a mano.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════ §4 SOLUCIÓN ════════════ -->
+<section class="section solucion" id="solucion">
+  <div class="container" data-reveal-root>
+    <div class="solucion-grid">
+      <h2 class="italic reveal">Un sistema,<br>no una herramienta.</h2>
+      <div class="solucion-copy">
+        <p class="reveal">Quantum Grow OS es la capa de IA que se sienta entre tu negocio y tus clientes. Agentes que califican leads en WhatsApp, atienden dudas con el contexto de tu empresa, agendan, cobran y entregan — usando los mismos canales que ya usas.</p>
+        <p class="reveal">No reemplazamos tu stack. Lo conectamos.</p>
+      </div>
+    </div>
+    <div class="chip-row reveal">
+      <span class="chip">Claude</span>
+      <span class="chip">n8n</span>
+      <span class="chip">WhatsApp Cloud API</span>
+      <span class="chip">Stripe</span>
+      <span class="chip">Calendly</span>
+      <span class="chip chip--accent">tu CRM</span>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════ §5 ARQUITECTURA ════════════ -->
+<section class="section arquitectura" id="arquitectura">
+  <div class="container" data-reveal-root>
+    <p class="eyebrow reveal">Arquitectura</p>
+    <h2 class="reveal">Cuatro capas.<br>Una operación.</h2>
+
+    <div class="arq-blocks">
+      <!-- 01 — Full width -->
+      <div class="arq-block arq-block--full reveal reveal--left">
+        <p class="arq-num">01</p>
+        <h3>Lead → conversación, en menos de 60 segundos.</h3>
+        <p>El agente recibe el lead desde tu anuncio, formulario o WhatsApp, lo califica con preguntas naturales y lo enruta. Si encaja, agenda. Si no, lo descarta sin gastarte una hora.</p>
+        <p class="arq-detail">Meta Ads → n8n webhook → Claude (qualifier agent) → Calendly</p>
+      </div>
+
+      <div class="arq-sep"></div>
+
+      <!-- 02 — Half -->
+      <div class="arq-block reveal reveal--left">
+        <p class="arq-num">02</p>
+        <h3>Responde como tú, no como un bot.</h3>
+        <p>Entrenamos al agente con tu propio material — ofertas, FAQs, tono, casos de éxito. Habla por WhatsApp con el contexto completo de cada cliente.</p>
+        <p class="arq-detail">WhatsApp Cloud API · RAG sobre tu base de conocimiento</p>
+      </div>
+
+      <!-- 03 — Half -->
+      <div class="arq-block reveal reveal--right">
+        <p class="arq-num">03</p>
+        <h3>Servicio que se ejecuta solo.</h3>
+        <p>Onboarding, formularios, follow-ups, generación de entregables y reportes. El cliente recibe, tú revisas. La parte aburrida desaparece.</p>
+        <p class="arq-detail">n8n + Claude + tus herramientas (Notion, Drive, Stripe, etc.)</p>
+      </div>
+
+      <div class="arq-sep"></div>
+
+      <!-- 04 — Full width -->
+      <div class="arq-block arq-block--full reveal reveal--right">
+        <p class="arq-num">04</p>
+        <h3>Tú ves todo. El sistema hace todo.</h3>
+        <p>Un panel sobrio con conversaciones, leads, ingresos y alertas. Si algo se sale de protocolo, el sistema te pasa el caso a ti — con todo el contexto resumido.</p>
+        <p class="arq-detail">Dashboard custom · Alerts: WhatsApp / email · Logs auditables</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════ §6 TRUST ════════════ -->
+<section class="section trust" id="trust">
+  <div class="container" data-reveal-root>
+    <p class="eyebrow reveal">Por qué funciona</p>
+    <h2 class="italic reveal">No vendemos chatbots.<br>Vendemos margen.</h2>
+
+    <div class="trust-claims">
+      <div class="trust-claim reveal">
+        <h3>Trabajamos contra resultado, no contra horas.</h3>
+        <p>Cada implementación se mide en leads cerrados, tickets evitados o servicio entregado. Si el sistema no mueve el número, no cobramos el siguiente mes.</p>
+      </div>
+      <div class="trust-claim reveal">
+        <h3>Cuatro sectores. Diecisiete proyectos en producción.</h3>
+        <p>Clínicas estéticas, tiendas Shopify, agencias de marketing e infoproductores — los únicos verticales donde sabemos que esto funciona. No tomamos proyectos fuera de ahí.</p>
+      </div>
+      <div class="trust-claim reveal">
+        <h3>El código y los flujos son tuyos.</h3>
+        <p>n8n self-hosted en tu infraestructura o en la nuestra. Sin lock-in, sin dependencia de una plataforma SaaS que mañana cambia su pricing.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════ §7 TESTIMONIOS ════════════ -->
+<section class="section testimonios" id="testimonios">
+  <div class="container">
+    <div class="testimonios-grid">
+      <div class="testimonios-intro" data-reveal-root>
+        <p class="eyebrow reveal">Lo que dicen</p>
+        <h2 class="reveal">Tres operaciones<br>reales.</h2>
+        <p class="testimonios-hint reveal">
+          <span class="t-counter"><span id="t-counter-num">01</span> / 03</span>
+          <span class="t-counter-sep">·</span>
+          <span>Click o arrastra para barajar →</span>
+        </p>
+      </div>
+
+      <div class="testimonial-deck-stage reveal reveal--scale" data-reveal-root>
+        <div class="testimonial-deck" id="testimonial-deck">
+          <article class="t-card" data-idx="1">
+            <header class="t-card-head">
+              <span class="t-card-num">01</span>
+              <span class="t-card-sector">Clínica · Madrid</span>
+            </header>
+            <blockquote class="t-card-quote">"Pasamos de responder WhatsApp hasta las 11 de la noche a tener el calendario lleno cada lunes. El agente cierra mejor que yo cuando estoy cansada."</blockquote>
+            <footer class="t-card-foot">
+              <p class="t-card-author">Marta Vidal</p>
+              <p class="t-card-role">Fundadora · Clínica Estética Norte</p>
+            </footer>
+          </article>
+
+          <article class="t-card" data-idx="2">
+            <header class="t-card-head">
+              <span class="t-card-num">02</span>
+              <span class="t-card-sector">DTC · Skincare</span>
+            </header>
+            <blockquote class="t-card-quote">"Bajamos la atención al cliente de tres personas a una. La que quedó ahora dedica el tiempo a casos de verdad, no a contestar 'cuándo llega mi pedido'."</blockquote>
+            <footer class="t-card-foot">
+              <p class="t-card-author">Diego Sanz</p>
+              <p class="t-card-role">COO · Marca DTC de skincare · +€2M/año</p>
+            </footer>
+          </article>
+
+          <article class="t-card" data-idx="3">
+            <header class="t-card-head">
+              <span class="t-card-num">03</span>
+              <span class="t-card-sector">Infoproducto</span>
+            </header>
+            <blockquote class="t-card-quote">"Quantum Grow montó el funnel completo de mi mentoría en tres semanas. Captación, llamadas, onboarding, todo. Yo solo aparezco a grabar las sesiones."</blockquote>
+            <footer class="t-card-foot">
+              <p class="t-card-author">Andrea Cifuentes</p>
+              <p class="t-card-role">Infoproductora · Comunidad de 4.000 miembros</p>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════ §8 PRICING ════════════ -->
+<section class="section pricing" id="pricing">
+  <div class="container">
+    <div class="pricing-header" data-reveal-root>
+      <p class="eyebrow reveal">Inversión</p>
+      <h2 class="italic reveal">Sin packs. Sin licencias<br>mensuales infladas.</h2>
+      <p class="pricing-intro reveal">Cada implementación se cotiza después del diagnóstico — porque una clínica con 200 leads/mes no necesita lo mismo que un e-commerce con 20.000. Estos son los tramos en los que solemos cerrar.</p>
+
+      <div class="pricing-toggle-wrap reveal">
+        <div class="pricing-toggle" id="pricing-toggle" data-billing="monthly">
+          <button type="button" class="pt-btn" data-billing="monthly">Mensual</button>
+          <button type="button" class="pt-btn" data-billing="annual">Anual <span class="pt-discount">−15%</span></button>
+          <span class="pt-pill" aria-hidden="true"></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="pricing-cards" id="pricing-cards" data-billing="monthly" data-reveal-root>
+      <!-- Tier 1 — Foundation -->
+      <article class="p-card reveal reveal--scale">
+        <p class="p-card-name">Foundation</p>
+        <p class="p-card-tag">Para validar.</p>
+        <div class="p-card-price">
+          <span class="pp-setup">€4.800 <em>setup</em></span>
+          <div class="pp-rec">
+            <span class="pp-num" data-monthly="€1.200" data-annual="€1.020">€1.200</span>
+            <span class="pp-period">/ mes</span>
+          </div>
+          <span class="pp-billing-note" data-monthly="Facturado mensual" data-annual="Facturado anual · ahorras €2.160">Facturado mensual</span>
+        </div>
+        <a href="#" class="p-card-cta">Reservar diagnóstico →</a>
+        <ul class="p-card-feats">
+          <li><span class="feat-mark">→</span>Un canal (WhatsApp o web)</li>
+          <li><span class="feat-mark">→</span>Un agente de IA</li>
+          <li><span class="feat-mark">→</span>Integración con tu stack</li>
+          <li><span class="feat-mark">→</span>Setup en 2–3 semanas</li>
+          <li><span class="feat-mark">→</span>Soporte por email</li>
+        </ul>
+      </article>
+
+      <!-- Tier 2 — Growth (featured) -->
+      <article class="p-card p-card--featured reveal reveal--scale">
+        <span class="p-card-badge">El habitual</span>
+        <p class="p-card-name">Growth</p>
+        <p class="p-card-tag">Multi-canal con dashboard operativo.</p>
+        <div class="p-card-price">
+          <span class="pp-setup">€9.500 <em>setup</em></span>
+          <div class="pp-rec">
+            <span class="pp-num" data-monthly="€2.400" data-annual="€2.040">€2.400</span>
+            <span class="pp-period">/ mes</span>
+          </div>
+          <span class="pp-billing-note" data-monthly="Facturado mensual" data-annual="Facturado anual · ahorras €4.320">Facturado mensual</span>
+        </div>
+        <a href="#" class="p-card-cta p-card-cta--accent">Reservar diagnóstico →</a>
+        <ul class="p-card-feats">
+          <li><span class="feat-mark">→</span>Multi-canal (WhatsApp + web + email)</li>
+          <li><span class="feat-mark">→</span>Agentes especializados por etapa</li>
+          <li><span class="feat-mark">→</span>Dashboard operativo en tiempo real</li>
+          <li><span class="feat-mark">→</span>Automatizaciones de entrega</li>
+          <li><span class="feat-mark">→</span>Setup en 3–5 semanas</li>
+          <li><span class="feat-mark">→</span>Soporte prioritario por WhatsApp</li>
+        </ul>
+      </article>
+
+      <!-- Tier 3 — Infrastructure -->
+      <article class="p-card reveal reveal--scale">
+        <p class="p-card-name">Infrastructure</p>
+        <p class="p-card-tag">Operación completa, a medida.</p>
+        <div class="p-card-price">
+          <span class="pp-setup">Desde €25.000 <em>setup</em></span>
+          <div class="pp-rec">
+            <span class="pp-num">A medida</span>
+          </div>
+          <span class="pp-billing-note">Compromiso mínimo 6 meses</span>
+        </div>
+        <a href="#" class="p-card-cta">Pedir presupuesto →</a>
+        <ul class="p-card-feats">
+          <li><span class="feat-mark">→</span>Captación + atención + entrega</li>
+          <li><span class="feat-mark">→</span>Reporting ejecutivo mensual</li>
+          <li><span class="feat-mark">→</span>Infraestructura self-hosted</li>
+          <li><span class="feat-mark">→</span>SLA de respuesta &lt; 2h</li>
+          <li><span class="feat-mark">→</span>Solo si facturas +€50K/mes</li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="pricing-bottom reveal">
+      <p class="pricing-cta-sub">Si en el diagnóstico no vemos cómo recuperar la inversión en menos de 6 meses, te lo decimos. No insistimos.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════ §9 FOOTER ════════════ -->
+<footer class="footer" id="footer">
+  <div class="container">
+    <div class="footer-tagline-wrap" data-reveal-root>
+      <p class="footer-tagline reveal">Construir, no prometer.</p>
+    </div>
+
+    <div data-reveal-root>
+      <p class="footer-bio reveal">Quantum Grow es una agencia de IA aplicada con sede en Murcia, España. Operamos en español e inglés.</p>
+
+      <div class="footer-cols reveal">
+        <div class="footer-col">
+          <p class="footer-col-title">Trabajo</p>
+          <a href="#">Casos</a>
+          <a href="#">Sectores</a>
+          <a href="#arquitectura">Sistema</a>
+          <a href="#">Notas</a>
+        </div>
+        <div class="footer-col">
+          <p class="footer-col-title">Empresa</p>
+          <a href="#">Sobre</a>
+          <a href="#">Contacto</a>
+          <a href="#pricing">Diagnóstico</a>
+          <a href="#">Empleo</a>
+        </div>
+        <div class="footer-col">
+          <p class="footer-col-title">Legal</p>
+          <a href="#">Privacidad</a>
+          <a href="#">Cookies</a>
+          <a href="#">Aviso legal</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom reveal">
+        <p class="footer-copy">© 2026 Quantum Grow · Hecho con cuidado, no con plantillas.</p>
+        <div class="footer-social">
+          <a href="#">LinkedIn</a>
+          <a href="#">X</a>
+          <a href="#">Email</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="qg-app.js"></script>
+</body>
+</html>
